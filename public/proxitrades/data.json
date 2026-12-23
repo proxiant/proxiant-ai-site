@@ -1,107 +1,152 @@
 {
- "stamp": "Wednesday, December 23, 2026 09:27 ET",
+ "stamp": "Wednesday, December 23, 2026 17:05 ET",
  "leads": [
   {
    "rank": 1,
-   "symbol": "NUAI",
+   "symbol": "JUNS",
    "side": "buy",
-   "entry": 6.1265,
-   "stop": 5.1547,
-   "target": 7.0983,
-   "why": "gap +19.9%, pre-market vol 5,357,680, rvol 0.6x"
+   "entry": 3.41,
+   "stop": 1.8953,
+   "target": 4.9247,
+   "why": "gap +20.1%, pre-market vol 2,913,639, rvol 0.2x"
   },
   {
    "rank": 2,
-   "symbol": "USAR",
+   "symbol": "NUAI",
    "side": "buy",
    "entry": 6.0,
-   "stop": 5.2618,
-   "target": 6.7382,
-   "why": "gap +7.5%, pre-market vol 6,516,149, rvol 2.3x"
+   "stop": 5.0483,
+   "target": 6.9517,
+   "why": "gap +17.4%, pre-market vol 5,826,707, rvol 0.7x"
   },
   {
    "rank": 3,
-   "symbol": "UUUU",
+   "symbol": "USAR",
    "side": "buy",
-   "entry": 6.42,
-   "stop": 5.8225,
-   "target": 7.0175,
-   "why": "gap +5.4%, pre-market vol 1,224,851, rvol 1.8x"
+   "entry": 5.97,
+   "stop": 5.2355,
+   "target": 6.7045,
+   "why": "gap +7.0%, pre-market vol 6,857,640, rvol 0.3x"
   },
   {
    "rank": 4,
-   "symbol": "MP",
-   "side": "buy",
-   "entry": 43.77,
-   "stop": 39.9483,
-   "target": 47.5917,
-   "why": "gap +7.2%, pre-market vol 2,043,690, rvol 4.7x"
+   "symbol": "AXTI",
+   "side": "sell",
+   "entry": 33.73,
+   "stop": 36.8137,
+   "target": 30.6463,
+   "why": "gap -2.5%, pre-market vol 167,978, rvol 0.1x"
   },
   {
    "rank": 5,
+   "symbol": "ONDS",
+   "side": "buy",
+   "entry": 4.9,
+   "stop": 4.4515,
+   "target": 5.3485,
+   "why": "gap +4.0%, pre-market vol 2,424,918, rvol 0.1x"
+  },
+  {
+   "rank": 6,
+   "symbol": "UUUU",
+   "side": "buy",
+   "entry": 6.45,
+   "stop": 5.8497,
+   "target": 7.0503,
+   "why": "gap +5.9%, pre-market vol 1,281,591, rvol 0.1x"
+  },
+  {
+   "rank": 7,
+   "symbol": "MP",
+   "side": "buy",
+   "entry": 43.0,
+   "stop": 39.2455,
+   "target": 46.7545,
+   "why": "gap +5.3%, pre-market vol 2,307,858, rvol 0.4x"
+  },
+  {
+   "rank": 8,
    "symbol": "ALM",
    "side": "buy",
-   "entry": 8.84,
-   "stop": 8.0875,
-   "target": 9.5925,
-   "why": "gap +5.9%, pre-market vol 333,555, rvol 1.1x"
+   "entry": 8.825,
+   "stop": 8.0738,
+   "target": 9.5762,
+   "why": "gap +5.7%, pre-market vol 352,971, rvol 0.1x"
+  },
+  {
+   "rank": 9,
+   "symbol": "STLA",
+   "side": "buy",
+   "entry": 3.14,
+   "stop": 2.9587,
+   "target": 3.3213,
+   "why": "gap +3.0%, pre-market vol 792,053, rvol 0.0x"
+  },
+  {
+   "rank": 10,
+   "symbol": "TECK",
+   "side": "buy",
+   "entry": 48.6,
+   "stop": 46.7986,
+   "target": 50.4014,
+   "why": "gap +2.9%, pre-market vol 153,723, rvol 0.1x"
   }
  ],
  "trades": [
   {
-   "symbol": "QQQ",
-   "side": "sell",
-   "entry": 663.38,
-   "exit": 665.2611,
-   "pnl_pct": -0.2836,
-   "pnl_usd": -141.08,
-   "reason": "flat"
+   "symbol": "ALM",
+   "side": "buy",
+   "entry": 9.39,
+   "exit": 9.44,
+   "pnl_pct": 0.5325,
+   "pnl_usd": 37.35,
+   "reason": "time"
   },
   {
-   "symbol": "UNP",
+   "symbol": "UUUU",
    "side": "buy",
-   "entry": 292.5142,
-   "exit": 284.8,
-   "pnl_pct": -2.64,
-   "pnl_usd": -401.14,
-   "reason": "rsi_recovered"
+   "entry": 6.75,
+   "exit": 6.94,
+   "pnl_pct": 2.8148,
+   "pnl_usd": 129.2,
+   "reason": "time"
   },
   {
-   "symbol": "COST",
+   "symbol": "KO",
    "side": "buy",
-   "entry": 1039.95,
-   "exit": 1047.76,
-   "pnl_pct": 0.75,
-   "pnl_usd": 31.24,
+   "entry": 93.39,
+   "exit": 93.68,
+   "pnl_pct": 0.31,
+   "pnl_usd": 15.37,
    "reason": "rsi_recovered"
   }
  ],
- "trades_day_label": "Tuesday Dec 22",
- "eod_text": "3 trades, 1 winner, a net loss of $511 on the paper book. Every fill above is real output from the live pipeline, the Hunter, Raptor, Kestrel, Swift and Eagle desks trading paper accounts, reported win or lose.",
+ "trades_day_label": "today",
+ "eod_text": "3 trades, 3 winners, a net gain of $182 on the paper book. Every fill above is real output from the live pipeline, the Hunter, Raptor, Kestrel, Swift and Eagle desks trading paper accounts, reported win or lose.",
  "board": [
   {
    "label": "This week",
-   "n": 3,
-   "win_rate": "33%",
-   "pnl_usd": "-2,424",
-   "closed_usd": "-511",
-   "open_usd": "-1,913"
+   "n": 6,
+   "win_rate": "67%",
+   "pnl_usd": "-1,094",
+   "closed_usd": "-329",
+   "open_usd": "-765"
   },
   {
    "label": "This month",
-   "n": 43,
-   "win_rate": "56%",
-   "pnl_usd": "-9,423",
-   "closed_usd": "+10,778",
-   "open_usd": "-20,201"
+   "n": 46,
+   "win_rate": "59%",
+   "pnl_usd": "-8,093",
+   "closed_usd": "+10,960",
+   "open_usd": "-19,052"
   },
   {
    "label": "Since 2026-11-16",
-   "n": 78,
-   "win_rate": "50%",
-   "pnl_usd": "-4,751",
-   "closed_usd": "+4,269",
-   "open_usd": "-9,020"
+   "n": 81,
+   "win_rate": "52%",
+   "pnl_usd": "-3,421",
+   "closed_usd": "+4,451",
+   "open_usd": "-7,872"
   }
  ],
  "public_epoch": "2026-08-17",
@@ -138,7 +183,7 @@
   "as_of": "2026-12-23",
   "epoch": "2026-08-17",
   "windows": [
-   "Dec 22",
+   "Today",
    "This week",
    "This month",
    "Since Aug 17"
@@ -153,57 +198,57 @@
     "started": "2026-08-17",
     "windows": [
      {
-      "label": "Dec 22",
-      "desk_pct": 0.0,
-      "spx_pct": -0.38,
-      "excess_pct": 0.38,
-      "beat": true,
-      "from": "2026-12-21",
-      "to": "2026-12-22",
-      "pnl_usd": 0.0
+      "label": "Today",
+      "desk_pct": 0.16,
+      "spx_pct": 0.79,
+      "excess_pct": -0.62,
+      "beat": false,
+      "from": "2026-12-22",
+      "to": "2026-12-23",
+      "pnl_usd": 166.55
      },
      {
       "label": "This week",
-      "desk_pct": 0.0,
-      "spx_pct": 0.2,
-      "excess_pct": -0.2,
+      "desk_pct": 0.16,
+      "spx_pct": 0.97,
+      "excess_pct": -0.8,
       "beat": false,
       "from": "2026-12-18",
       "to": "2026-12-23",
-      "pnl_usd": 0.0
+      "pnl_usd": 166.55
      },
      {
       "label": "This month",
-      "desk_pct": 0.08,
-      "spx_pct": -0.55,
-      "excess_pct": 0.63,
+      "desk_pct": 0.24,
+      "spx_pct": 0.21,
+      "excess_pct": 0.03,
       "beat": true,
       "from": "2026-11-30",
       "to": "2026-12-23",
-      "pnl_usd": 76.38
+      "pnl_usd": 242.93
      },
      {
       "label": "Since Aug 17",
-      "desk_pct": 1.86,
-      "spx_pct": -6.11,
-      "excess_pct": 7.97,
+      "desk_pct": 2.02,
+      "spx_pct": -5.4,
+      "excess_pct": 7.42,
       "beat": true,
       "from": "2026-08-14",
       "to": "2026-12-23",
-      "pnl_usd": 974.48
+      "pnl_usd": 1141.03
      }
     ],
     "since_start": {
-     "desk_pct": 1.86,
-     "spx_pct": -6.11,
-     "excess_pct": 7.97,
+     "desk_pct": 2.02,
+     "spx_pct": -5.4,
+     "excess_pct": 7.42,
      "beat": true,
      "from": "2026-08-14",
      "to": "2026-12-23",
-     "pnl_usd": 974.48
+     "pnl_usd": 1141.03
     },
     "open_pnl_usd": 0.0,
-    "trades": 95
+    "trades": 97
    },
    {
     "desk": "raptor",
@@ -214,20 +259,20 @@
     "started": "2026-08-21",
     "windows": [
      {
-      "label": "Dec 22",
+      "label": "Today",
       "desk_pct": 0.0,
-      "spx_pct": -0.38,
-      "excess_pct": 0.38,
-      "beat": true,
-      "from": "2026-12-21",
-      "to": "2026-12-22",
+      "spx_pct": 0.79,
+      "excess_pct": -0.79,
+      "beat": false,
+      "from": "2026-12-22",
+      "to": "2026-12-23",
       "pnl_usd": 0.0
      },
      {
       "label": "This week",
       "desk_pct": 0.0,
-      "spx_pct": 0.2,
-      "excess_pct": -0.2,
+      "spx_pct": 0.97,
+      "excess_pct": -0.97,
       "beat": false,
       "from": "2026-12-18",
       "to": "2026-12-23",
@@ -236,9 +281,9 @@
      {
       "label": "This month",
       "desk_pct": 0.0,
-      "spx_pct": -0.55,
-      "excess_pct": 0.55,
-      "beat": true,
+      "spx_pct": 0.21,
+      "excess_pct": -0.21,
+      "beat": false,
       "from": "2026-11-30",
       "to": "2026-12-23",
       "pnl_usd": 0.0
@@ -246,8 +291,8 @@
      {
       "label": "Since Aug 17",
       "desk_pct": 1.23,
-      "spx_pct": -4.42,
-      "excess_pct": 5.65,
+      "spx_pct": -3.69,
+      "excess_pct": 4.92,
       "beat": true,
       "from": "2026-08-20",
       "to": "2026-12-23",
@@ -256,8 +301,8 @@
     ],
     "since_start": {
      "desk_pct": 1.23,
-     "spx_pct": -4.42,
-     "excess_pct": 5.65,
+     "spx_pct": -3.69,
+     "excess_pct": 4.92,
      "beat": true,
      "from": "2026-08-20",
      "to": "2026-12-23",
@@ -275,57 +320,57 @@
     "started": "2026-11-16",
     "windows": [
      {
-      "label": "Dec 22",
-      "desk_pct": 0.31,
-      "spx_pct": -0.38,
-      "excess_pct": 0.69,
-      "beat": true,
-      "from": "2026-12-21",
-      "to": "2026-12-22",
-      "pnl_usd": 315.62
+      "label": "Today",
+      "desk_pct": 0.17,
+      "spx_pct": 0.79,
+      "excess_pct": -0.62,
+      "beat": false,
+      "from": "2026-12-22",
+      "to": "2026-12-23",
+      "pnl_usd": 174.1
      },
      {
       "label": "This week",
-      "desk_pct": 0.27,
-      "spx_pct": 0.2,
-      "excess_pct": 0.07,
-      "beat": true,
+      "desk_pct": 0.44,
+      "spx_pct": 0.97,
+      "excess_pct": -0.53,
+      "beat": false,
       "from": "2026-12-18",
       "to": "2026-12-23",
-      "pnl_usd": 278.66
+      "pnl_usd": 452.76
      },
      {
       "label": "This month",
-      "desk_pct": 0.37,
-      "spx_pct": -0.55,
-      "excess_pct": 0.92,
+      "desk_pct": 0.54,
+      "spx_pct": 0.21,
+      "excess_pct": 0.34,
       "beat": true,
       "from": "2026-11-30",
       "to": "2026-12-23",
-      "pnl_usd": 383.56
+      "pnl_usd": 557.66
      },
      {
       "label": "Since Aug 17",
-      "desk_pct": 3.07,
-      "spx_pct": -3.38,
-      "excess_pct": 6.45,
+      "desk_pct": 3.24,
+      "spx_pct": -2.64,
+      "excess_pct": 5.88,
       "beat": true,
       "from": "2026-11-13",
       "to": "2026-12-23",
-      "pnl_usd": 3067.29
+      "pnl_usd": 3241.39
      }
     ],
     "since_start": {
-     "desk_pct": 3.07,
-     "spx_pct": -3.38,
-     "excess_pct": 6.45,
+     "desk_pct": 3.24,
+     "spx_pct": -2.64,
+     "excess_pct": 5.88,
      "beat": true,
      "from": "2026-11-13",
      "to": "2026-12-23",
-     "pnl_usd": 3067.29
+     "pnl_usd": 3241.39
     },
-    "open_pnl_usd": 60.61,
-    "trades": 20
+    "open_pnl_usd": 219.34,
+    "trades": 21
    },
    {
     "desk": "swift",
@@ -336,20 +381,20 @@
     "started": "2026-11-16",
     "windows": [
      {
-      "label": "Dec 22",
-      "desk_pct": -0.14,
-      "spx_pct": -0.38,
-      "excess_pct": 0.24,
-      "beat": true,
-      "from": "2026-12-21",
-      "to": "2026-12-22",
-      "pnl_usd": -141.08
+      "label": "Today",
+      "desk_pct": 0.0,
+      "spx_pct": 0.79,
+      "excess_pct": -0.79,
+      "beat": false,
+      "from": "2026-12-22",
+      "to": "2026-12-23",
+      "pnl_usd": 0.0
      },
      {
       "label": "This week",
       "desk_pct": -0.14,
-      "spx_pct": 0.2,
-      "excess_pct": -0.34,
+      "spx_pct": 0.97,
+      "excess_pct": -1.11,
       "beat": false,
       "from": "2026-12-18",
       "to": "2026-12-23",
@@ -358,8 +403,8 @@
      {
       "label": "This month",
       "desk_pct": 1.01,
-      "spx_pct": -0.55,
-      "excess_pct": 1.56,
+      "spx_pct": 0.21,
+      "excess_pct": 0.8,
       "beat": true,
       "from": "2026-11-30",
       "to": "2026-12-23",
@@ -368,8 +413,8 @@
      {
       "label": "Since Aug 17",
       "desk_pct": 2.16,
-      "spx_pct": -3.38,
-      "excess_pct": 5.54,
+      "spx_pct": -2.64,
+      "excess_pct": 4.8,
       "beat": true,
       "from": "2026-11-13",
       "to": "2026-12-23",
@@ -378,8 +423,8 @@
     ],
     "since_start": {
      "desk_pct": 2.16,
-     "spx_pct": -3.38,
-     "excess_pct": 5.54,
+     "spx_pct": -2.64,
+     "excess_pct": 4.8,
      "beat": true,
      "from": "2026-11-13",
      "to": "2026-12-23",
@@ -397,56 +442,56 @@
     "started": "2026-11-16",
     "windows": [
      {
-      "label": "Dec 22",
-      "desk_pct": -0.24,
-      "spx_pct": -0.38,
-      "excess_pct": 0.14,
-      "beat": true,
-      "from": "2026-12-21",
-      "to": "2026-12-22",
-      "pnl_usd": -955.42
+      "label": "Today",
+      "desk_pct": 0.25,
+      "spx_pct": 0.79,
+      "excess_pct": -0.53,
+      "beat": false,
+      "from": "2026-12-22",
+      "to": "2026-12-23",
+      "pnl_usd": 989.41
      },
      {
       "label": "This week",
-      "desk_pct": -0.92,
-      "spx_pct": 0.2,
-      "excess_pct": -1.12,
+      "desk_pct": -0.4,
+      "spx_pct": 0.97,
+      "excess_pct": -1.37,
       "beat": false,
       "from": "2026-12-18",
       "to": "2026-12-23",
-      "pnl_usd": -3593.82
+      "pnl_usd": -1572.51
      },
      {
       "label": "This month",
-      "desk_pct": -2.98,
-      "spx_pct": -0.55,
-      "excess_pct": -2.43,
+      "desk_pct": -2.47,
+      "spx_pct": 0.21,
+      "excess_pct": -2.68,
       "beat": false,
       "from": "2026-11-30",
       "to": "2026-12-23",
-      "pnl_usd": -11938.16
+      "pnl_usd": -9916.85
      },
      {
       "label": "Since Aug 17",
-      "desk_pct": -2.76,
-      "spx_pct": -3.38,
-      "excess_pct": 0.61,
+      "desk_pct": -2.26,
+      "spx_pct": -2.64,
+      "excess_pct": 0.38,
       "beat": true,
       "from": "2026-11-13",
       "to": "2026-12-23",
-      "pnl_usd": -11059.06
+      "pnl_usd": -9037.75
      }
     ],
     "since_start": {
-     "desk_pct": -2.76,
-     "spx_pct": -3.38,
-     "excess_pct": 0.61,
+     "desk_pct": -2.26,
+     "spx_pct": -2.64,
+     "excess_pct": 0.38,
      "beat": true,
      "from": "2026-11-13",
      "to": "2026-12-23",
-     "pnl_usd": -11059.06
+     "pnl_usd": -9037.75
     },
-    "open_pnl_usd": -10112.6,
+    "open_pnl_usd": -8091.29,
     "trades": 11
    }
   ],
@@ -455,34 +500,34 @@
    "capital_usd": 800000,
    "windows": [
     {
-     "label": "Dec 22",
-     "desk_pct": -0.1,
-     "spx_pct": -0.38,
-     "excess_pct": 0.28,
-     "beat": true,
-     "from": "2026-12-21",
-     "to": "2026-12-22",
-     "pnl_usd": -780.88
+     "label": "Today",
+     "desk_pct": 0.17,
+     "spx_pct": 0.79,
+     "excess_pct": -0.62,
+     "beat": false,
+     "from": "2026-12-22",
+     "to": "2026-12-23",
+     "pnl_usd": 1330.06
     },
     {
      "label": "This week",
-     "desk_pct": -0.3,
-     "spx_pct": 0.2,
-     "excess_pct": -0.51,
+     "desk_pct": -0.14,
+     "spx_pct": 0.97,
+     "excess_pct": -1.11,
      "beat": false,
      "from": "2026-12-18",
      "to": "2026-12-23",
-     "pnl_usd": -2424.34
+     "pnl_usd": -1094.28
     },
     {
      "label": "This month",
-     "desk_pct": -1.17,
-     "spx_pct": -0.55,
-     "excess_pct": -0.62,
+     "desk_pct": -1.0,
+     "spx_pct": 0.21,
+     "excess_pct": -1.21,
      "beat": false,
      "from": "2026-11-30",
      "to": "2026-12-23",
-     "pnl_usd": -9422.85
+     "pnl_usd": -8092.79
     },
     {
      "label": "Since Aug 17",
@@ -492,26 +537,26 @@
     }
    ],
    "since_start": {
-    "desk_pct": -0.59,
-    "spx_pct": -3.38,
-    "excess_pct": 2.79,
+    "desk_pct": -0.43,
+    "spx_pct": -2.64,
+    "excess_pct": 2.22,
     "beat": true,
     "from": "2026-11-13",
     "to": "2026-12-23",
-    "pnl_usd": -4750.85
+    "pnl_usd": -3420.79
    },
    "headline": {
     "label": "Since Nov 16",
-    "desk_pct": -0.59,
-    "spx_pct": -3.38,
-    "excess_pct": 2.79,
+    "desk_pct": -0.43,
+    "spx_pct": -2.64,
+    "excess_pct": 2.22,
     "beat": true,
     "from": "2026-11-13",
     "to": "2026-12-23",
-    "pnl_usd": -4750.85
+    "pnl_usd": -3420.79
    }
   },
-  "beats": 10,
+  "beats": 8,
   "tries": 15,
   "benchmark": "SPY price return between the same closes",
   "note": "Return on the desk's own notional pool: realised trades plus open positions marked at the close. Paper account."
