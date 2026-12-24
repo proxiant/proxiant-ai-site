@@ -1,5 +1,5 @@
 {
- "stamp": "Wednesday, December 23, 2026 17:05 ET",
+ "stamp": "Thursday, December 24, 2026 09:27 ET",
  "leads": [
   {
    "rank": 1,
@@ -121,7 +121,7 @@
    "reason": "rsi_recovered"
   }
  ],
- "trades_day_label": "today",
+ "trades_day_label": "Wednesday Dec 23",
  "eod_text": "3 trades, 3 winners, a net gain of $182 on the paper book. Every fill above is real output from the live pipeline, the Hunter, Raptor, Kestrel, Swift and Eagle desks trading paper accounts, reported win or lose.",
  "board": [
   {
@@ -180,10 +180,10 @@
  "request_repo": "proxiant/proxiant-ai-site",
  "request_api": "",
  "returns": {
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "epoch": "2026-08-17",
   "windows": [
-   "Today",
+   "Dec 23",
    "This week",
    "This month",
    "Since Aug 17"
@@ -198,7 +198,7 @@
     "started": "2026-08-17",
     "windows": [
      {
-      "label": "Today",
+      "label": "Dec 23",
       "desk_pct": 0.16,
       "spx_pct": 0.79,
       "excess_pct": -0.62,
@@ -259,7 +259,7 @@
     "started": "2026-08-21",
     "windows": [
      {
-      "label": "Today",
+      "label": "Dec 23",
       "desk_pct": 0.0,
       "spx_pct": 0.79,
       "excess_pct": -0.79,
@@ -320,7 +320,7 @@
     "started": "2026-11-16",
     "windows": [
      {
-      "label": "Today",
+      "label": "Dec 23",
       "desk_pct": 0.17,
       "spx_pct": 0.79,
       "excess_pct": -0.62,
@@ -381,7 +381,7 @@
     "started": "2026-11-16",
     "windows": [
      {
-      "label": "Today",
+      "label": "Dec 23",
       "desk_pct": 0.0,
       "spx_pct": 0.79,
       "excess_pct": -0.79,
@@ -442,7 +442,7 @@
     "started": "2026-11-16",
     "windows": [
      {
-      "label": "Today",
+      "label": "Dec 23",
       "desk_pct": 0.25,
       "spx_pct": 0.79,
       "excess_pct": -0.53,
@@ -500,7 +500,7 @@
    "capital_usd": 800000,
    "windows": [
     {
-     "label": "Today",
+     "label": "Dec 23",
      "desk_pct": 0.17,
      "spx_pct": 0.79,
      "excess_pct": -0.62,
