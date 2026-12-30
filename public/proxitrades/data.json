@@ -1,95 +1,50 @@
 {
- "stamp": "Tuesday, December 29, 2026 17:05 ET",
+ "stamp": "Wednesday, December 30, 2026 09:27 ET",
  "leads": [
   {
    "rank": 1,
-   "symbol": "CRML",
+   "symbol": "SGLY",
    "side": "buy",
-   "entry": 3.7,
-   "stop": 3.0659,
-   "target": 4.3341,
-   "why": "gap +5.4%, pre-market vol 4,253,057, rvol 0.2x"
+   "entry": 8.21,
+   "stop": 5.3924,
+   "target": 11.0276,
+   "why": "gap +32.2%, pre-market vol 2,210,940, rvol 4.3x"
   },
   {
    "rank": 2,
-   "symbol": "AGLT",
+   "symbol": "CRML",
    "side": "buy",
-   "entry": 16.3682,
-   "stop": 13.3987,
-   "target": 19.3377,
-   "why": "gap +3.2%, pre-market vol 399,935, rvol 0.1x"
+   "entry": 4.43,
+   "stop": 3.6297,
+   "target": 5.2303,
+   "why": "gap +6.0%, pre-market vol 5,455,038, rvol 3.1x"
   },
   {
    "rank": 3,
-   "symbol": "USAR",
+   "symbol": "CYPH",
    "side": "buy",
-   "entry": 7.05,
-   "stop": 6.0534,
-   "target": 8.0466,
-   "why": "gap +2.2%, pre-market vol 5,786,256, rvol 0.2x"
+   "entry": 17.78,
+   "stop": 14.6538,
+   "target": 20.9062,
+   "why": "gap +10.8%, pre-market vol 165,934, rvol 1.4x"
   },
   {
    "rank": 4,
-   "symbol": "UAMY",
+   "symbol": "SHAZ",
    "side": "buy",
-   "entry": 3.21,
-   "stop": 2.7757,
-   "target": 3.6443,
-   "why": "gap +2.9%, pre-market vol 408,276, rvol 0.1x"
+   "entry": 32.4653,
+   "stop": 27.7516,
+   "target": 37.179,
+   "why": "gap +6.4%, pre-market vol 408,583, rvol 0.7x"
   },
   {
    "rank": 5,
-   "symbol": "IREN",
+   "symbol": "BB",
    "side": "buy",
-   "entry": 14.27,
-   "stop": 12.5793,
-   "target": 15.9607,
-   "why": "gap +2.1%, pre-market vol 2,411,292, rvol 0.1x"
-  },
-  {
-   "rank": 6,
-   "symbol": "AXTI",
-   "side": "sell",
-   "entry": 32.85,
-   "stop": 35.4832,
-   "target": 30.2168,
-   "why": "gap -3.1%, pre-market vol 175,332, rvol 0.1x"
-  },
-  {
-   "rank": 7,
-   "symbol": "RGTI",
-   "side": "buy",
-   "entry": 10.52,
-   "stop": 9.3222,
-   "target": 11.7178,
-   "why": "gap +2.8%, pre-market vol 973,059, rvol 0.1x"
-  },
-  {
-   "rank": 8,
-   "symbol": "CRWV",
-   "side": "buy",
-   "entry": 59.06,
-   "stop": 52.9748,
-   "target": 65.1452,
-   "why": "gap +2.2%, pre-market vol 891,078, rvol 0.1x"
-  },
-  {
-   "rank": 9,
-   "symbol": "IONQ",
-   "side": "buy",
-   "entry": 31.99,
-   "stop": 28.7226,
-   "target": 35.2574,
-   "why": "gap +8.2%, pre-market vol 3,055,645, rvol 0.3x"
-  },
-  {
-   "rank": 10,
-   "symbol": "QUBT",
-   "side": "buy",
-   "entry": 5.37,
-   "stop": 4.8748,
-   "target": 5.8652,
-   "why": "gap +2.3%, pre-market vol 237,695, rvol 0.1x"
+   "entry": 13.8,
+   "stop": 12.7974,
+   "target": 14.8026,
+   "why": "gap +6.6%, pre-market vol 1,263,815, rvol 0.8x"
   }
  ],
  "trades": [
@@ -192,7 +147,7 @@
    "target": 809.25
   }
  ],
- "posture": "LONG",
+ "posture": "DEFENSIVE",
  "donate_url": "https://buymeacoffee.com/proxiant",
  "research": [
   {
@@ -213,10 +168,10 @@
  "request_repo": "proxiant/proxiant-ai-site",
  "request_api": "",
  "returns": {
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "epoch": "2026-08-17",
   "windows": [
-   "Today",
+   "Dec 29",
    "This week",
    "This month",
    "Since Aug 17"
@@ -231,7 +186,7 @@
     "started": "2026-08-17",
     "windows": [
      {
-      "label": "Today",
+      "label": "Dec 29",
       "desk_pct": 0.0,
       "spx_pct": -0.31,
       "excess_pct": 0.31,
@@ -292,7 +247,7 @@
     "started": "2026-08-21",
     "windows": [
      {
-      "label": "Today",
+      "label": "Dec 29",
       "desk_pct": 2.23,
       "spx_pct": -0.31,
       "excess_pct": 2.54,
@@ -353,7 +308,7 @@
     "started": "2026-11-16",
     "windows": [
      {
-      "label": "Today",
+      "label": "Dec 29",
       "desk_pct": 0.0,
       "spx_pct": -0.31,
       "excess_pct": 0.31,
@@ -414,7 +369,7 @@
     "started": "2026-11-16",
     "windows": [
      {
-      "label": "Today",
+      "label": "Dec 29",
       "desk_pct": 0.0,
       "spx_pct": -0.31,
       "excess_pct": 0.31,
@@ -475,7 +430,7 @@
     "started": "2026-11-16",
     "windows": [
      {
-      "label": "Today",
+      "label": "Dec 29",
       "desk_pct": -0.07,
       "spx_pct": -0.31,
       "excess_pct": 0.24,
@@ -533,7 +488,7 @@
    "capital_usd": 800000,
    "windows": [
     {
-     "label": "Today",
+     "label": "Dec 29",
      "desk_pct": 0.25,
      "spx_pct": -0.31,
      "excess_pct": 0.56,
