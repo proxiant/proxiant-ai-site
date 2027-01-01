@@ -1,5 +1,5 @@
 {
- "stamp": "Thursday, December 31, 2026 17:05 ET",
+ "stamp": "Friday, January 01, 2027 13:12 ET",
  "leads": [
   {
    "rank": 1,
@@ -103,7 +103,7 @@
    "reason": "flat"
   }
  ],
- "trades_day_label": "today",
+ "trades_day_label": "Thursday Dec 31",
  "eod_text": "1 trade, 1 winner, a net gain of $91 on the paper book. Every fill above is real output from the live pipeline, the Hunter, Raptor, Kestrel, Swift and Eagle desks trading paper accounts, reported win or lose.",
  "board": [
   {
@@ -116,11 +116,11 @@
   },
   {
    "label": "This month",
-   "n": 54,
-   "win_rate": "57%",
-   "pnl_usd": "-6,995",
-   "closed_usd": "+2,232",
-   "open_usd": "-9,227"
+   "n": 0,
+   "win_rate": "-",
+   "pnl_usd": "+0",
+   "closed_usd": "-",
+   "open_usd": "+0"
   },
   {
    "label": "Since 2026-11-16",
@@ -188,15 +188,22 @@
    "requested_by": "k8-labproject-github",
    "headline": "HAPN screens as a trough-multiple earnings rebound, but the downtrend and steady insider selling make this a wait-for-confirmation name.",
    "href": "/proxitrades/research/HAPN.html"
+  },
+  {
+   "symbol": "PGY",
+   "date": "2027-01-01",
+   "requested_by": "k8-labproject-github",
+   "headline": "PGY's earnings inflection is on the calendar, but the downtrend and quantitative downside support a Neutral stance until the January 28, 2027 print confirms dur",
+   "href": "/proxitrades/research/PGY.html"
   }
  ],
  "request_repo": "proxiant/proxiant-ai-site",
  "request_api": "",
  "returns": {
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "epoch": "2026-08-17",
   "windows": [
-   "Today",
+   "Dec 31",
    "This week",
    "This month",
    "Since Aug 17"
@@ -211,7 +218,7 @@
     "started": "2026-08-17",
     "windows": [
      {
-      "label": "Today",
+      "label": "Dec 31",
       "desk_pct": 0.0,
       "spx_pct": -0.85,
       "excess_pct": 0.85,
@@ -232,13 +239,13 @@
      },
      {
       "label": "This month",
-      "desk_pct": 0.36,
-      "spx_pct": -1.3,
-      "excess_pct": 1.66,
-      "beat": true,
-      "from": "2026-11-30",
+      "desk_pct": 0.0,
+      "spx_pct": 0.0,
+      "excess_pct": 0.0,
+      "beat": false,
+      "from": "2026-12-31",
       "to": "2026-12-31",
-      "pnl_usd": 360.68
+      "pnl_usd": 0.0
      },
      {
       "label": "Since Aug 17",
@@ -272,7 +279,7 @@
     "started": "2026-08-21",
     "windows": [
      {
-      "label": "Today",
+      "label": "Dec 31",
       "desk_pct": -1.35,
       "spx_pct": -0.85,
       "excess_pct": -0.5,
@@ -293,13 +300,13 @@
      },
      {
       "label": "This month",
-      "desk_pct": 2.95,
-      "spx_pct": -1.3,
-      "excess_pct": 4.24,
-      "beat": true,
-      "from": "2026-11-30",
+      "desk_pct": 0.0,
+      "spx_pct": 0.0,
+      "excess_pct": 0.0,
+      "beat": false,
+      "from": "2026-12-31",
       "to": "2026-12-31",
-      "pnl_usd": 2982.7
+      "pnl_usd": 0.0
      },
      {
       "label": "Since Aug 17",
@@ -333,7 +340,7 @@
     "started": "2026-11-16",
     "windows": [
      {
-      "label": "Today",
+      "label": "Dec 31",
       "desk_pct": 0.0,
       "spx_pct": -0.85,
       "excess_pct": 0.85,
@@ -354,13 +361,13 @@
      },
      {
       "label": "This month",
-      "desk_pct": 0.9,
-      "spx_pct": -1.3,
-      "excess_pct": 2.19,
-      "beat": true,
-      "from": "2026-11-30",
+      "desk_pct": 0.0,
+      "spx_pct": 0.0,
+      "excess_pct": 0.0,
+      "beat": false,
+      "from": "2026-12-31",
       "to": "2026-12-31",
-      "pnl_usd": 919.52
+      "pnl_usd": 0.0
      },
      {
       "label": "Since Aug 17",
@@ -394,7 +401,7 @@
     "started": "2026-11-16",
     "windows": [
      {
-      "label": "Today",
+      "label": "Dec 31",
       "desk_pct": 0.09,
       "spx_pct": -0.85,
       "excess_pct": 0.94,
@@ -415,13 +422,13 @@
      },
      {
       "label": "This month",
-      "desk_pct": 1.05,
-      "spx_pct": -1.3,
-      "excess_pct": 2.35,
-      "beat": true,
-      "from": "2026-11-30",
+      "desk_pct": 0.0,
+      "spx_pct": 0.0,
+      "excess_pct": 0.0,
+      "beat": false,
+      "from": "2026-12-31",
       "to": "2026-12-31",
-      "pnl_usd": 1065.68
+      "pnl_usd": 0.0
      },
      {
       "label": "Since Aug 17",
@@ -455,7 +462,7 @@
     "started": "2026-11-16",
     "windows": [
      {
-      "label": "Today",
+      "label": "Dec 31",
       "desk_pct": -0.02,
       "spx_pct": -0.85,
       "excess_pct": 0.83,
@@ -476,13 +483,13 @@
      },
      {
       "label": "This month",
-      "desk_pct": -3.07,
-      "spx_pct": -1.3,
-      "excess_pct": -1.78,
+      "desk_pct": 0.0,
+      "spx_pct": 0.0,
+      "excess_pct": 0.0,
       "beat": false,
-      "from": "2026-11-30",
+      "from": "2026-12-31",
       "to": "2026-12-31",
-      "pnl_usd": -12323.48
+      "pnl_usd": 0.0
      },
      {
       "label": "Since Aug 17",
@@ -513,7 +520,7 @@
    "capital_usd": 800000,
    "windows": [
     {
-     "label": "Today",
+     "label": "Dec 31",
      "desk_pct": -0.18,
      "spx_pct": -0.85,
      "excess_pct": 0.67,
@@ -534,13 +541,13 @@
     },
     {
      "label": "This month",
-     "desk_pct": -0.87,
-     "spx_pct": -1.3,
-     "excess_pct": 0.43,
-     "beat": true,
-     "from": "2026-11-30",
+     "desk_pct": 0.0,
+     "spx_pct": 0.0,
+     "excess_pct": 0.0,
+     "beat": false,
+     "from": "2026-12-31",
      "to": "2026-12-31",
-     "pnl_usd": -6994.9
+     "pnl_usd": 0.0
     },
     {
      "label": "Since Aug 17",
@@ -569,7 +576,7 @@
     "pnl_usd": -2322.9
    }
   },
-  "beats": 14,
+  "beats": 10,
   "tries": 15,
   "benchmark": "SPY price return between the same closes",
   "note": "Return on the desk's own notional pool: realised trades plus open positions marked at the close. Paper account."
